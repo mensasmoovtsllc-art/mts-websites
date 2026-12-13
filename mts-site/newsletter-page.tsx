@@ -10,7 +10,7 @@ type Issue = { title: string; summary: string; date: string; url: string };
 export const metadata = {
     title: "Newsletter | MTS Insights",
     description:
-        "Insights on cybersecurity, clean water and technology from MensaSmoov Technologies and Solutions, published as a LinkedIn newsletter.",
+        "IT Matters: The Edge, a LinkedIn newsletter of practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher.",
 };
 
 function formatDate(value: string) {
@@ -40,8 +40,9 @@ export default function NewsletterPage() {
                     <h1 className="text-4xl md:text-5xl font-light mb-6 tracking-tight">
                         Insights &amp; <span className="text-[#05DDFB] font-normal">Innovations</span>
                     </h1>
+                    <p className="text-xl text-white mb-3 font-normal">IT Matters: The Edge</p>
                     <p className="text-lg text-white/70 max-w-2xl mx-auto font-light leading-relaxed">
-                        Insights on cybersecurity, clean water and technology, published on LinkedIn.
+                        Practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher. Every other Monday: lessons from RMF/ATO and continuous monitoring, what current research says about wireless and AI security, and hands-on how-tos from my own labs. Sources cited, no hype.
                     </p>
                 </div>
             </div>
@@ -52,7 +53,7 @@ export default function NewsletterPage() {
                         {issues.length === 0 ? (
                             <div className="bg-white p-16 rounded-3xl border border-gray-100 text-center shadow-sm">
                                 <p className="text-xl text-[#00345C]/70 font-light leading-relaxed mb-6">
-                                    Our newsletter is published on LinkedIn.
+                                    IT Matters: The Edge is published on LinkedIn.
                                 </p>
                                 <a
                                     href={NEWSLETTER_URL}
@@ -93,7 +94,7 @@ export default function NewsletterPage() {
                         <div className="bg-[#00345C] text-white p-8 rounded-3xl shadow-sm">
                             <h3 className="text-2xl font-light mb-4">Stay ahead of the curve</h3>
                             <p className="text-white/70 font-light leading-relaxed mb-6">
-                                Get each new issue in your LinkedIn feed and inbox.
+                                Get each new issue of IT Matters: The Edge in your LinkedIn feed and inbox.
                             </p>
                             <a
                                 href={SUBSCRIBE_URL}

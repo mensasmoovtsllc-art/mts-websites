@@ -1,36 +1,184 @@
 {
   "issues": [
-    {"date": "2026-07-09", "title": "Fields, Forecasts, and Virtual Frontiers: How AI Is Transforming Agriculture, Climate Science, and 3D Worlds", "summary": "What AI delivers in precision farming, climate forecasting and immersive 3D environments, where it falls short, and what responsible deployment requires.", "url": "https://www.linkedin.com/pulse/fields-forecasts-virtual-frontiers-how-ai-agriculture-el-mensah-yfcte/"},
-    {"date": "2026-07-02", "title": "AI Without Guardrails Is a Liability: Building an Ethics and Safety Framework for the Modern Organization", "summary": "Why capability alone is no longer the right question as AI moves into cyber-physical systems, and how organizations can build ethics and safety into how they deploy it.", "url": "https://www.linkedin.com/pulse/ai-without-guardrails-liability-building-ethics-safety-el-mensah-oonqe/"},
-    {"date": "2026-06-25", "title": "From MYCIN to Deep Learning: The Evolution of AI in Healthcare and Bioinformatics", "summary": "How AI in healthcare grew from early rule-based expert systems to machine learning and deep learning across the clinical continuum.", "url": "https://www.linkedin.com/pulse/from-mycin-deep-learning-evolution-ai-healthcare-sabastian-el-mensah-mftae/"},
-    {"date": "2026-06-17", "title": "From Data to Decisions: How AI Is Reshaping Data Science, Augmented Analytics, and Society", "summary": "The three connected waves through which AI is changing how organizations use data to make decisions, and what that means for society.", "url": "https://www.linkedin.com/pulse/from-data-decisions-how-ai-reshaping-science-society-el-mensah-vqsae/"},
-    {"date": "2026-06-11", "title": "When AI Learns to Feel: How Affective Computing Is Transforming Mental Health Detection and Care", "summary": "How emotion AI could close the gap between what patients experience and what they report, and the questions it raises for mental health care.", "url": "https://www.linkedin.com/pulse/when-ai-learns-feel-how-affective-computing-mental-health-el-mensah-xyxxe/"},
-    {"date": "2026-06-03", "title": "AI Strategy in Retail Banking: From Retrospective Reporting to Proactive Financial Intelligence", "summary": "Why banking systems built to look backward miss predictable financial stress, and how AI-driven strategy can anticipate it and intervene in time.", "url": "https://www.linkedin.com/pulse/ai-strategy-retail-banking-from-retrospective-sabastian-el-mensah-sgh7e/"},
-    {"date": "2026-05-27", "title": "AI-Driven Cybersecurity and Ethical Data Management in Health Information Systems: What Responsible Deployment Requires", "summary": "Why a compromised AI system in healthcare is a patient safety event, not just a data breach, and what responsible deployment requires.", "url": "https://www.linkedin.com/pulse/ai-driven-cybersecurity-ethical-data-management-health-el-mensah-m3bwe/"},
-    {"date": "2026-05-20", "title": "Responsible AI in Action: Evaluating the CarbonMLP Case Study in Sustainable Transportation", "summary": "An evaluation of a deep learning model that predicts vehicle CO2 emissions with transparency built in, as an example of accountable AI.", "url": "https://www.linkedin.com/pulse/responsible-ai-action-evaluating-carbonmlp-case-study-el-mensah-bz90e/"},
-    {"date": "2026-05-13", "title": "AI and Machine Learning in Cybersecurity and Financial Markets: Key Research Findings, Gaps, and What Comes Next", "summary": "A synthesis of current research on AI and ML in cybersecurity and finance: where the breakthroughs are real, where the gaps are, and what comes next.", "url": "https://www.linkedin.com/pulse/ai-machine-learning-cybersecurity-financial-markets-key-el-mensah-1r0we/"},
-    {"date": "2026-05-06", "title": "Securing the Invisible Highway: A Critical Evaluation of Optical Transport Network Security Requirements", "summary": "A critical look at whether the security frameworks protecting fiber-optic backbone networks are ready for the quantum era.", "url": "https://www.linkedin.com/pulse/securing-invisible-highway-critical-evaluation-sabastian-el-mensah-yvfme/"},
-    {"date": "2026-04-29", "title": "Who Controls the Controllers? Evaluating Category-Based Administrative Access Control Policies", "summary": "A review of a new framework for governing who can change access rules: its formal strengths, its human factors gap, and what it means for enterprise governance.", "url": "https://www.linkedin.com/pulse/who-controls-controllers-evaluating-category-based-access-el-mensah-g4pve/"},
-    {"date": "2026-04-22", "title": "FAIRRSS: How We Built an AI-Powered Financial Security Risk System on IBM watsonx.ai", "summary": "How the FAIRRSS project, built in the IBM SkillsBuild AI Experiential Lab, turns security alerts into risk signals with dollar figures, evidence trails and accountable approvals.", "url": "https://www.linkedin.com/pulse/fairrss-how-we-built-ai-powered-financial-security-risk-el-mensah-aacqe/"},
-    {"date": "2026-04-09", "title": "Critical Evaluation of a Unified Computational Model for Security Risk Assessment in IoT-Based Healthcare Transportation Systems", "summary": "An assessment of a security risk model for IoT-enabled healthcare transportation: its strengths, privacy limitations and methodological gaps.", "url": "https://www.linkedin.com/pulse/critical-evaluation-unified-computational-model-risk-el-mensah-981we/"},
-    {"date": "2026-03-26", "title": "Secure Software Development Practices and Persistent Programming Flaws", "summary": "Why injection flaws and broken access control remain among the most exploited weaknesses, and the development practices that prevent them.", "url": "https://www.linkedin.com/pulse/secure-software-development-practices-persistent-flaws-el-mensah-6xz7f/"},
-    {"date": "2026-03-19", "title": "Biometric Authentication and What We Truly Authenticate Against", "summary": "What is actually being verified when a fingerprint or face unlocks a device, and what that means for trusting biometric authentication.", "url": "https://www.linkedin.com/pulse/biometric-authentication-what-we-truly-authenticate-el-mensah-tdufe/"},
-    {"date": "2026-03-12", "title": "Built-In vs. Bolted-On Security: Modern Strategies for Strengthening Network Architecture", "summary": "Why security should be built in rather than bolted on, and practical strategies for strengthening legacy industrial, IoT and cloud networks.", "url": "https://www.linkedin.com/pulse/builtin-vs-boltedon-security-modern-strategies-sabastian-el-mensah-htwpe/"},
-    {"date": "2026-03-06", "title": "Balancing Fragility and Security: Rethinking Penetration Testing in SCADA and Critical Infrastructure Systems", "summary": "Why avoiding penetration tests on fragile SCADA and industrial control systems is not the same as protecting them, and safer ways to test.", "url": "https://www.linkedin.com/pulse/balancing-fragility-security-rethinking-penetration-scada-el-mensah-xg7kc/"},
-    {"date": "2026-02-26", "title": "Balancing Business Operations and Security in Enterprise Security Architecture", "summary": "How security architects can balance innovation, collaboration and regulatory pressure when they cannot make design decisions in isolation.", "url": "https://www.linkedin.com/pulse/balancing-business-operations-security-enterprise-sabastian-el-mensah-gxyve/"},
-    {"date": "2026-02-18", "title": "Can Security Training Really Compensate for Human Error?", "summary": "Why breaches still happen in well-architected organizations, and how far awareness training can go in reducing human error.", "url": "https://www.linkedin.com/pulse/can-security-training-really-compensate-human-error-el-mensah-flwfe/"},
-    {"date": "2026-02-14", "title": "The Illusion of Security: Why Visible Cybersecurity Measures Fail and How to Fix Them", "summary": "Why organizations adopt security measures that are more for show than substance, and how to replace them with controls that work.", "url": "https://www.linkedin.com/pulse/illusion-security-why-visible-cybersecurity-measures-fail-el-mensah-scdve/"},
-    {"date": "2026-01-28", "title": "Turning Sun, Air & Rain Into Trust: The RAW AERO Advantage", "summary": "How RAW AERO's design combines water from air, rainwater collection and solar power, and why social structures matter as much as the technology.", "url": "https://www.linkedin.com/pulse/turning-sun-air-rain-trust-raw-aero-advantage-sabastian-el-mensah-c9c9e/"},
-    {"date": "2026-01-22", "title": "Sociotechnical Forces Shaping RAW AERO's Innovation Strategy for Sustainable Water Security in Ghana", "summary": "How cultural and organizational factors decide whether new technologies succeed, and what that means for RAW AERO's strategy in Ghana.", "url": "https://www.linkedin.com/pulse/sociotechnical-forces-shaping-raw-aeros-innovation-water-el-mensah-rhbwf/"},
-    {"date": "2026-01-15", "title": "Turning Uncertainty into Opportunity: How Serendipity, Error, and Adaptation Drive Innovation", "summary": "Why unexpected insights, mistakes and adaptive learning often drive more innovation than planned processes, and how organizations can use them.", "url": "https://www.linkedin.com/pulse/turning-uncertainty-opportunity-how-serendipity-error-el-mensah-43yze/"},
-    {"date": "2026-01-09", "title": "Lessons from Kodak: Why Scenario Planning is Critical for Innovation and Change", "summary": "How Kodak's reliance on traditional forecasting left it unprepared for the digital shift it helped invent, and why scenario planning matters.", "url": "https://www.linkedin.com/pulse/lessons-from-kodak-why-scenario-planning-critical-change-el-mensah-owshc/"},
-    {"date": "2026-01-01", "title": "Forecasting vs. Scenario Planning: Which Approach Prepares You for the Future?", "summary": "How standard forecasting and scenario planning differ when organizations face economic shocks and technological upheaval.", "url": "https://www.linkedin.com/pulse/forecasting-vs-scenario-planning-which-approach-you-future-el-mensah-kugue/"},
-    {"date": "2025-12-18", "title": "The Power of Forecasting and Predictions", "summary": "What Arthur C. Clarke's geostationary satellite concept shows about how visionary predictions and data-driven forecasting shape innovation.", "url": "https://www.linkedin.com/pulse/power-forecasting-predictions-sabastian-el-mensah-xpmde/"},
-    {"date": "2025-12-14", "title": "Penicillin and LSD: Accidental and Serendipitous Innovation", "summary": "Two famous discoveries that show how accidents and unexpected realizations can lead to major advances.", "url": "https://www.linkedin.com/pulse/penicillin-lsd-accidental-serendipitous-innovation-el-mensah-ozzqe/"},
-    {"date": "2025-12-11", "title": "Delphi vs. SWOT Analysis: Key Similarities, Differences, and Real-World Applications", "summary": "How the Delphi method and SWOT analysis compare as tools for gathering and analyzing information, and when to use each.", "url": "https://www.linkedin.com/pulse/delphi-vs-swot-analysis-key-similarities-differences-el-mensah-zpxge/"},
-    {"date": "2025-11-06", "title": "Evaluating U.S. Cybercrime Laws and Enhancing International Cooperation", "summary": "Whether U.S. cybercrime laws are enough against borderless threats, and why international cooperation matters.", "url": "https://www.linkedin.com/pulse/evaluating-us-cybercrime-laws-enhancing-international-el-mensah-fv0qe/"},
-    {"date": "2024-05-24", "title": "Strategic Business and IT Alignment", "summary": "Why aligning IT with business strategy has become essential to innovation and success, with a real-world example.", "url": "https://www.linkedin.com/pulse/aligning-strategic-business-sabastian-el-mensah-sk00e/"},
-    {"date": "2024-05-14", "title": "The Implementation of Organizational Change", "summary": "Strategies and frameworks leaders can use to manage organizational change successfully.", "url": "https://www.linkedin.com/pulse/implementation-organizational-change-sabastian-el-mensah-vrcrc/"},
-    {"date": "2024-05-01", "title": "The Essentials for Information Security Posture", "summary": "Why an organization's own people are often its weakest link, and the essentials of a strong information security posture.", "url": "https://www.linkedin.com/pulse/essentials-information-security-posture-sabastian-el-mensah-w18pe/"}
+    {
+      "date": "2026-07-09",
+      "title": "Fields, Forecasts, and Virtual Frontiers: How AI Is Transforming Agriculture, Climate Science, and 3D Worlds",
+      "summary": "What AI delivers in precision farming, climate forecasting and immersive 3D environments, where it falls short, and what responsible deployment requires.",
+      "url": "https://www.linkedin.com/pulse/fields-forecasts-virtual-frontiers-how-ai-agriculture-el-mensah-yfcte/"
+    },
+    {
+      "date": "2026-07-02",
+      "title": "AI Without Guardrails Is a Liability: Building an Ethics and Safety Framework for the Modern Organization",
+      "summary": "Why capability alone is no longer the right question as AI moves into cyber-physical systems, and how organizations can build ethics and safety into how they deploy it.",
+      "url": "https://www.linkedin.com/pulse/ai-without-guardrails-liability-building-ethics-safety-el-mensah-oonqe/"
+    },
+    {
+      "date": "2026-06-25",
+      "title": "From MYCIN to Deep Learning: The Evolution of AI in Healthcare and Bioinformatics",
+      "summary": "How AI in healthcare grew from early rule-based expert systems to machine learning and deep learning across the clinical continuum.",
+      "url": "https://www.linkedin.com/pulse/from-mycin-deep-learning-evolution-ai-healthcare-sabastian-el-mensah-mftae/"
+    },
+    {
+      "date": "2026-06-17",
+      "title": "From Data to Decisions: How AI Is Reshaping Data Science, Augmented Analytics, and Society",
+      "summary": "The three connected waves through which AI is changing how organizations use data to make decisions, and what that means for society.",
+      "url": "https://www.linkedin.com/pulse/from-data-decisions-how-ai-reshaping-science-society-el-mensah-vqsae/"
+    },
+    {
+      "date": "2026-06-11",
+      "title": "When AI Learns to Feel: How Affective Computing Is Transforming Mental Health Detection and Care",
+      "summary": "How emotion AI could close the gap between what patients experience and what they report, and the questions it raises for mental health care.",
+      "url": "https://www.linkedin.com/pulse/when-ai-learns-feel-how-affective-computing-mental-health-el-mensah-xyxxe/"
+    },
+    {
+      "date": "2026-06-03",
+      "title": "AI Strategy in Retail Banking: From Retrospective Reporting to Proactive Financial Intelligence",
+      "summary": "Why banking systems built to look backward miss predictable financial stress, and how AI-driven strategy can anticipate it and intervene in time.",
+      "url": "https://www.linkedin.com/pulse/ai-strategy-retail-banking-from-retrospective-sabastian-el-mensah-sgh7e/"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "AI-Driven Cybersecurity and Ethical Data Management in Health Information Systems: What Responsible Deployment Requires",
+      "summary": "Why a compromised AI system in healthcare is a patient safety event, not just a data breach, and what responsible deployment requires.",
+      "url": "https://www.linkedin.com/pulse/ai-driven-cybersecurity-ethical-data-management-health-el-mensah-m3bwe/"
+    },
+    {
+      "date": "2026-05-20",
+      "title": "Responsible AI in Action: Evaluating the CarbonMLP Case Study in Sustainable Transportation",
+      "summary": "An evaluation of a deep learning model that predicts vehicle CO2 emissions with transparency built in, as an example of accountable AI.",
+      "url": "https://www.linkedin.com/pulse/responsible-ai-action-evaluating-carbonmlp-case-study-el-mensah-bz90e/"
+    },
+    {
+      "date": "2026-05-13",
+      "title": "AI and Machine Learning in Cybersecurity and Financial Markets: Key Research Findings, Gaps, and What Comes Next",
+      "summary": "A synthesis of current research on AI and ML in cybersecurity and finance: where the breakthroughs are real, where the gaps are, and what comes next.",
+      "url": "https://www.linkedin.com/pulse/ai-machine-learning-cybersecurity-financial-markets-key-el-mensah-1r0we/"
+    },
+    {
+      "date": "2026-05-06",
+      "title": "Securing the Invisible Highway: A Critical Evaluation of Optical Transport Network Security Requirements",
+      "summary": "A critical look at whether the security frameworks protecting fiber-optic backbone networks are ready for the quantum era.",
+      "url": "https://www.linkedin.com/pulse/securing-invisible-highway-critical-evaluation-sabastian-el-mensah-yvfme/"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "Who Controls the Controllers? Evaluating Category-Based Administrative Access Control Policies",
+      "summary": "A review of a new framework for governing who can change access rules: its formal strengths, its human factors gap, and what it means for enterprise governance.",
+      "url": "https://www.linkedin.com/pulse/who-controls-controllers-evaluating-category-based-access-el-mensah-g4pve/"
+    },
+    {
+      "date": "2026-04-22",
+      "title": "FAIRRSS: How We Built an AI-Powered Financial Security Risk System on IBM watsonx.ai",
+      "summary": "How the FAIRRSS project, built in the IBM SkillsBuild AI Experiential Lab, turns security alerts into risk signals with dollar figures, evidence trails and accountable approvals.",
+      "url": "https://www.linkedin.com/pulse/fairrss-how-we-built-ai-powered-financial-security-risk-el-mensah-aacqe/"
+    },
+    {
+      "date": "2026-04-09",
+      "title": "Critical Evaluation of a Unified Computational Model for Security Risk Assessment in IoT-Based Healthcare Transportation Systems",
+      "summary": "An assessment of a security risk model for IoT-enabled healthcare transportation: its strengths, privacy limitations and methodological gaps.",
+      "url": "https://www.linkedin.com/pulse/critical-evaluation-unified-computational-model-risk-el-mensah-981we/"
+    },
+    {
+      "date": "2026-03-26",
+      "title": "Secure Software Development Practices and Persistent Programming Flaws",
+      "summary": "Why injection flaws and broken access control remain among the most exploited weaknesses, and the development practices that prevent them.",
+      "url": "https://www.linkedin.com/pulse/secure-software-development-practices-persistent-flaws-el-mensah-6xz7f/"
+    },
+    {
+      "date": "2026-03-19",
+      "title": "Biometric Authentication and What We Truly Authenticate Against",
+      "summary": "What is actually being verified when a fingerprint or face unlocks a device, and what that means for trusting biometric authentication.",
+      "url": "https://www.linkedin.com/pulse/biometric-authentication-what-we-truly-authenticate-el-mensah-tdufe/"
+    },
+    {
+      "date": "2026-03-12",
+      "title": "Built-In vs. Bolted-On Security: Modern Strategies for Strengthening Network Architecture",
+      "summary": "Why security should be built in rather than bolted on, and practical strategies for strengthening legacy industrial, IoT and cloud networks.",
+      "url": "https://www.linkedin.com/pulse/builtin-vs-boltedon-security-modern-strategies-sabastian-el-mensah-htwpe/"
+    },
+    {
+      "date": "2026-03-06",
+      "title": "Balancing Fragility and Security: Rethinking Penetration Testing in SCADA and Critical Infrastructure Systems",
+      "summary": "Why avoiding penetration tests on fragile SCADA and industrial control systems is not the same as protecting them, and safer ways to test.",
+      "url": "https://www.linkedin.com/pulse/balancing-fragility-security-rethinking-penetration-scada-el-mensah-xg7kc/"
+    },
+    {
+      "date": "2026-02-26",
+      "title": "Balancing Business Operations and Security in Enterprise Security Architecture",
+      "summary": "How security architects can balance innovation, collaboration and regulatory pressure when they cannot make design decisions in isolation.",
+      "url": "https://www.linkedin.com/pulse/balancing-business-operations-security-enterprise-sabastian-el-mensah-gxyve/"
+    },
+    {
+      "date": "2026-02-18",
+      "title": "Can Security Training Really Compensate for Human Error?",
+      "summary": "Why breaches still happen in well-architected organizations, and how far awareness training can go in reducing human error.",
+      "url": "https://www.linkedin.com/pulse/can-security-training-really-compensate-human-error-el-mensah-flwfe/"
+    },
+    {
+      "date": "2026-02-14",
+      "title": "The Illusion of Security: Why Visible Cybersecurity Measures Fail and How to Fix Them",
+      "summary": "Why organizations adopt security measures that are more for show than substance, and how to replace them with controls that work.",
+      "url": "https://www.linkedin.com/pulse/illusion-security-why-visible-cybersecurity-measures-fail-el-mensah-scdve/"
+    },
+    {
+      "date": "2026-01-15",
+      "title": "Turning Uncertainty into Opportunity: How Serendipity, Error, and Adaptation Drive Innovation",
+      "summary": "Why unexpected insights, mistakes and adaptive learning often drive more innovation than planned processes, and how organizations can use them.",
+      "url": "https://www.linkedin.com/pulse/turning-uncertainty-opportunity-how-serendipity-error-el-mensah-43yze/"
+    },
+    {
+      "date": "2026-01-09",
+      "title": "Lessons from Kodak: Why Scenario Planning is Critical for Innovation and Change",
+      "summary": "How Kodak's reliance on traditional forecasting left it unprepared for the digital shift it helped invent, and why scenario planning matters.",
+      "url": "https://www.linkedin.com/pulse/lessons-from-kodak-why-scenario-planning-critical-change-el-mensah-owshc/"
+    },
+    {
+      "date": "2026-01-01",
+      "title": "Forecasting vs. Scenario Planning: Which Approach Prepares You for the Future?",
+      "summary": "How standard forecasting and scenario planning differ when organizations face economic shocks and technological upheaval.",
+      "url": "https://www.linkedin.com/pulse/forecasting-vs-scenario-planning-which-approach-you-future-el-mensah-kugue/"
+    },
+    {
+      "date": "2025-12-18",
+      "title": "The Power of Forecasting and Predictions",
+      "summary": "What Arthur C. Clarke's geostationary satellite concept shows about how visionary predictions and data-driven forecasting shape innovation.",
+      "url": "https://www.linkedin.com/pulse/power-forecasting-predictions-sabastian-el-mensah-xpmde/"
+    },
+    {
+      "date": "2025-12-14",
+      "title": "Penicillin and LSD: Accidental and Serendipitous Innovation",
+      "summary": "Two famous discoveries that show how accidents and unexpected realizations can lead to major advances.",
+      "url": "https://www.linkedin.com/pulse/penicillin-lsd-accidental-serendipitous-innovation-el-mensah-ozzqe/"
+    },
+    {
+      "date": "2025-12-11",
+      "title": "Delphi vs. SWOT Analysis: Key Similarities, Differences, and Real-World Applications",
+      "summary": "How the Delphi method and SWOT analysis compare as tools for gathering and analyzing information, and when to use each.",
+      "url": "https://www.linkedin.com/pulse/delphi-vs-swot-analysis-key-similarities-differences-el-mensah-zpxge/"
+    },
+    {
+      "date": "2025-11-06",
+      "title": "Evaluating U.S. Cybercrime Laws and Enhancing International Cooperation",
+      "summary": "Whether U.S. cybercrime laws are enough against borderless threats, and why international cooperation matters.",
+      "url": "https://www.linkedin.com/pulse/evaluating-us-cybercrime-laws-enhancing-international-el-mensah-fv0qe/"
+    },
+    {
+      "date": "2024-05-24",
+      "title": "Strategic Business and IT Alignment",
+      "summary": "Why aligning IT with business strategy has become essential to innovation and success, with a real-world example.",
+      "url": "https://www.linkedin.com/pulse/aligning-strategic-business-sabastian-el-mensah-sk00e/"
+    },
+    {
+      "date": "2024-05-14",
+      "title": "The Implementation of Organizational Change",
+      "summary": "Strategies and frameworks leaders can use to manage organizational change successfully.",
+      "url": "https://www.linkedin.com/pulse/implementation-organizational-change-sabastian-el-mensah-vrcrc/"
+    },
+    {
+      "date": "2024-05-01",
+      "title": "The Essentials for Information Security Posture",
+      "summary": "Why an organization's own people are often its weakest link, and the essentials of a strong information security posture.",
+      "url": "https://www.linkedin.com/pulse/essentials-information-security-posture-sabastian-el-mensah-w18pe/"
+    }
   ]
 }
