@@ -1,0 +1,120 @@
+import issuesData from "@/data/linkedinIssues.json";
+
+const SUBSCRIBE_URL =
+    "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7191447795717877761";
+const NEWSLETTER_URL =
+    "https://www.linkedin.com/newsletters/it-matters-the-edge-7191447795717877761/";
+
+type Issue = { title: string; summary: string; date: string; url: string };
+
+export const metadata = {
+    title: "Newsletter | MTS Insights",
+    description:
+        "Insights on cybersecurity, clean water and technology from MensaSmoov Technologies and Solutions, published as a LinkedIn newsletter.",
+};
+
+function formatDate(value: string) {
+    const [y, m, d] = value.split("-").map(Number);
+    if (!y || !m || !d) return value;
+    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        timeZone: "UTC",
+    });
+}
+
+export default function NewsletterPage() {
+    const issues = [...((issuesData as { issues: Issue[] }).issues ?? [])].sort((a, b) =>
+        b.date.localeCompare(a.date)
+    );
+
+    return (
+        <div className="bg-gray-50 min-h-screen">
+            {/* Hero Header */}
+            <div className="bg-[#00345C] text-white py-24">
+                <div className="container mx-auto px-6 text-center">
+                    <div className="inline-block px-3 py-1 mb-4 border border-[#05DDFB]/30 rounded-full text-[#05DDFB] text-xs font-bold tracking-widest uppercase bg-[#05DDFB]/10">
+                        Newsletter
+                    </div>
+                    <h1 className="text-4xl md:text-5xl font-light mb-6 tracking-tight">
+                        Insights &amp; <span className="text-[#05DDFB] font-normal">Innovations</span>
+                    </h1>
+                    <p className="text-lg text-white/70 max-w-2xl mx-auto font-light leading-relaxed">
+                        Insights on cybersecurity, clean water and technology, published on LinkedIn.
+                    </p>
+                </div>
+            </div>
+            <div className="container mx-auto px-6 py-16">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    {/* Newsletter issues */}
+                    <div className="lg:col-span-8 space-y-8">
+                        {issues.length === 0 ? (
+                            <div className="bg-white p-16 rounded-3xl border border-gray-100 text-center shadow-sm">
+                                <p className="text-xl text-[#00345C]/70 font-light leading-relaxed mb-6">
+                                    Our newsletter is published on LinkedIn.
+                                </p>
+                                <a
+                                    href={NEWSLETTER_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-block px-6 py-3 rounded-full bg-[#0A66C2] text-white font-medium"
+                                >
+                                    Read the newsletter on LinkedIn
+                                </a>
+                            </div>
+                        ) : (
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                {issues.map((issue) => (
+                                    <a
+                                        key={issue.url}
+                                        href={issue.url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="block bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+                                    >
+                                        <p className="text-sm text-[#05DDFB] font-medium mb-3">
+                                            {formatDate(issue.date)}
+                                        </p>
+                                        <h2 className="text-2xl text-[#00345C] font-normal leading-snug mb-3">
+                                            {issue.title}
+                                        </h2>
+                                        <p className="text-[#00345C]/70 font-light leading-relaxed mb-5">
+                                            {issue.summary}
+                                        </p>
+                                        <span className="text-[#0A66C2] font-medium">Read on LinkedIn</span>
+                                    </a>
+                                ))}
+                            </div>
+                        )}
+                    </div>
+                    {/* Sidebar: subscribe on LinkedIn */}
+                    <div className="lg:col-span-4 space-y-12">
+                        <div className="bg-[#00345C] text-white p-8 rounded-3xl shadow-sm">
+                            <h3 className="text-2xl font-light mb-4">Stay ahead of the curve</h3>
+                            <p className="text-white/70 font-light leading-relaxed mb-6">
+                                Get each new issue in your LinkedIn feed and inbox.
+                            </p>
+                            <a
+                                href={SUBSCRIBE_URL}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="block text-center px-6 py-3 rounded-full bg-[#0A66C2] text-white font-medium"
+                            >
+                                Subscribe on LinkedIn
+                            </a>
+                            <a
+                                href={NEWSLETTER_URL}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="block text-center mt-4 text-[#05DDFB] text-sm"
+                            >
+                                View all issues on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
