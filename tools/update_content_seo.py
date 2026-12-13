@@ -117,7 +117,7 @@ for card in h.get("innovations", {}).get("cards", []):
             {"label": "Power", "value": "Solar", "highlightColor": colors[-1]},
         ]
 tb = h.get("timeBanner", {})
-tb.pop("launchDate", None)  # no countdown; shows the static banner below
+tb["launchDate"] = "2026-01-01T00:00:00Z"  # past date: no countdown, shows the static banner below
 done = h.get("timeBannerCompleted", {})
 done["titleMessage"] = "Pilots in Ghana, 2027"
 done["description"] = "Solar-powered drinking water from air, now in testing. The first pilot units go to schools in Ghana in 2027."
