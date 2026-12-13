@@ -5,7 +5,7 @@ const SUBSCRIBE_URL =
 const NEWSLETTER_URL =
     "https://www.linkedin.com/newsletters/it-matters-the-edge-7191447795717877761/";
 
-type Issue = { title: string; summary: string; date: string; url: string };
+type Issue = { title: string; summary: string; date: string; url: string; image?: string };
 
 export const metadata = {
     title: "Newsletter | MTS Insights",
@@ -72,8 +72,18 @@ export default function NewsletterPage() {
                                         href={issue.url}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="block bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+                                        className="block bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
                                     >
+                                        {issue.image ? (
+                                            // eslint-disable-next-line @next/next/no-img-element
+                                            <img
+                                                src={issue.image}
+                                                alt=""
+                                                loading="lazy"
+                                                className="w-full aspect-[16/9] object-cover bg-gray-100"
+                                            />
+                                        ) : null}
+                                        <div className="p-8">
                                         <p className="text-sm text-[#05DDFB] font-medium mb-3">
                                             {formatDate(issue.date)}
                                         </p>
@@ -84,6 +94,7 @@ export default function NewsletterPage() {
                                             {issue.summary}
                                         </p>
                                         <span className="text-[#0A66C2] font-medium">Read on LinkedIn</span>
+                                        </div>
                                     </a>
                                 ))}
                             </div>

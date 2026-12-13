@@ -35,7 +35,9 @@ d["categories"] = []
 open(p, "w", encoding="utf-8").write(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
 print("template posts removed")
 EOF
+python3 "$REPO/tools/fetch_newsletter_covers.py" "$APP" || echo "cover images skipped"
 chown mensasmoovts-web:mensasmoovts-web "$APP/app/newsletter/page.tsx" "$APP/data/linkedinIssues.json" "$APP/data/blogData.json"
+chown -R mensasmoovts-web:mensasmoovts-web "$APP/public/newsletter-covers" 2>/dev/null
 
 echo "building (a few minutes)..."
 sudo -u mensasmoovts-web bash -lc "cd '$APP' && npm run build" > /tmp/mts-build-$TS.log 2>&1 || { tail -25 /tmp/mts-build-$TS.log; restore "build failed"; }
