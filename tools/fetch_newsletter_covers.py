@@ -8,6 +8,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -41,11 +42,13 @@ for issue in data["issues"]:
             if "article-cover_image" not in img_url:
                 raise ValueError("no article cover")
             target.write_bytes(get(img_url))
+            time.sleep(8)  # stay under LinkedIn's rate limit
         issue["image"] = f"/newsletter-covers/{slug}.jpg"
         ok += 1
     except Exception as e:  # keep going; the card shows without an image
         issue.pop("image", None)
         print(f"no cover: {slug} ({e})")
+        time.sleep(8)
 
 data_file.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 print(f"covers: {ok}/{len(data['issues'])}")
