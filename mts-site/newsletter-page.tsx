@@ -8,7 +8,7 @@ const NEWSLETTER_URL =
 type Issue = { title: string; summary: string; date: string; url: string; image?: string };
 
 export const metadata = {
-    title: "Newsletter | MTS Insights",
+    title: "Newsletter: IT Matters: The Edge",
     description:
         "IT Matters: The Edge, a LinkedIn newsletter of practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher.",
 };
