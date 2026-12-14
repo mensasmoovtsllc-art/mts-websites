@@ -5,7 +5,7 @@ const SUBSCRIBE_URL =
 const NEWSLETTER_URL =
     "https://www.linkedin.com/newsletters/it-matters-the-edge-7191447795717877761/";
 
-type Issue = { title: string; summary: string; date: string; url: string; image?: string };
+type Issue = { title: string; summary: string; date: string; url: string; image?: string; archive?: boolean };
 
 export const metadata = {
     title: "Newsletter: IT Matters: The Edge",
@@ -25,8 +25,35 @@ function formatDate(value: string) {
 }
 
 export default function NewsletterPage() {
-    const issues = [...((issuesData as { issues: Issue[] }).issues ?? [])].sort((a, b) =>
+    const all = [...((issuesData as { issues: Issue[] }).issues ?? [])].sort((a, b) =>
         b.date.localeCompare(a.date)
+    );
+    const latest = all.filter((i) => !i.archive);
+    const archive = all.filter((i) => i.archive);
+
+    const renderCards = (list: Issue[]) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {list.map((issue) => (
+                <a
+                    key={issue.url}
+                    href={issue.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
+                >
+                    {issue.image ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={issue.image} alt="" loading="lazy" className="w-full aspect-[16/9] object-cover bg-gray-100" />
+                    ) : null}
+                    <div className="p-8">
+                        <p className="text-sm text-[#05DDFB] font-medium mb-3">{formatDate(issue.date)}</p>
+                        <h2 className="text-2xl text-[#00345C] font-normal leading-snug mb-3">{issue.title}</h2>
+                        <p className="text-[#00345C]/70 font-light leading-relaxed mb-5">{issue.summary}</p>
+                        <span className="text-[#0A66C2] font-medium">Read on LinkedIn</span>
+                    </div>
+                </a>
+            ))}
+        </div>
     );
 
     return (
@@ -42,63 +69,44 @@ export default function NewsletterPage() {
                     </h1>
                     <p className="text-xl text-white mb-3 font-normal">IT Matters: The Edge</p>
                     <p className="text-lg text-white/70 max-w-2xl mx-auto font-light leading-relaxed">
-                        Practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher. Every other Monday: lessons from RMF/ATO and continuous monitoring, what current research says about wireless and AI security, and hands-on how-tos from my own labs. Sources cited, no hype.
+                        Practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher. Every other Monday: lessons from RMF/ATO and continuous monitoring, what current research says about wireless and AI security, and hands-on how-tos from the lab. Sources cited, no hype.
                     </p>
+                    <p className="mt-4 text-[#05DDFB] font-medium">New series starts January 4, 2027.</p>
                 </div>
             </div>
             <div className="container mx-auto px-6 py-16">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                     {/* Newsletter issues */}
-                    <div className="lg:col-span-8 space-y-8">
-                        {issues.length === 0 ? (
-                            <div className="bg-white p-16 rounded-3xl border border-gray-100 text-center shadow-sm">
-                                <p className="text-xl text-[#00345C]/70 font-light leading-relaxed mb-6">
-                                    IT Matters: The Edge is published on LinkedIn.
-                                </p>
-                                <a
-                                    href={NEWSLETTER_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-block px-6 py-3 rounded-full bg-[#0A66C2] text-white font-medium"
-                                >
-                                    Read the newsletter on LinkedIn
-                                </a>
-                            </div>
-                        ) : (
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                                {issues.map((issue) => (
+                    <div className="lg:col-span-8 space-y-12">
+                        <section>
+                            <h2 className="text-3xl text-[#00345C] font-light mb-6">Latest issues</h2>
+                            {latest.length === 0 ? (
+                                <div className="bg-white p-12 rounded-3xl border border-gray-100 text-center shadow-sm">
+                                    <p className="text-xl text-[#00345C]/70 font-light leading-relaxed mb-6">
+                                        IT Matters: The Edge relaunches as a cybersecurity series on January 4, 2027.
+                                    </p>
                                     <a
-                                        key={issue.url}
-                                        href={issue.url}
+                                        href={SUBSCRIBE_URL}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="block bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
+                                        className="inline-block px-6 py-3 rounded-full bg-[#0A66C2] text-white font-medium"
                                     >
-                                        {issue.image ? (
-                                            // eslint-disable-next-line @next/next/no-img-element
-                                            <img
-                                                src={issue.image}
-                                                alt=""
-                                                loading="lazy"
-                                                className="w-full aspect-[16/9] object-cover bg-gray-100"
-                                            />
-                                        ) : null}
-                                        <div className="p-8">
-                                        <p className="text-sm text-[#05DDFB] font-medium mb-3">
-                                            {formatDate(issue.date)}
-                                        </p>
-                                        <h2 className="text-2xl text-[#00345C] font-normal leading-snug mb-3">
-                                            {issue.title}
-                                        </h2>
-                                        <p className="text-[#00345C]/70 font-light leading-relaxed mb-5">
-                                            {issue.summary}
-                                        </p>
-                                        <span className="text-[#0A66C2] font-medium">Read on LinkedIn</span>
-                                        </div>
+                                        Subscribe on LinkedIn
                                     </a>
-                                ))}
-                            </div>
-                        )}
+                                </div>
+                            ) : (
+                                renderCards(latest)
+                            )}
+                        </section>
+                        {archive.length > 0 ? (
+                            <section>
+                                <h2 className="text-3xl text-[#00345C] font-light mb-2">Archive (2024–2026)</h2>
+                                <p className="text-[#00345C]/70 font-light mb-6">
+                                    Earlier articles on cybersecurity, AI and innovation strategy.
+                                </p>
+                                {renderCards(archive)}
+                            </section>
+                        ) : null}
                     </div>
                     {/* Sidebar: subscribe on LinkedIn */}
                     <div className="lg:col-span-4 space-y-12">
