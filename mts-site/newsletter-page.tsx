@@ -11,6 +11,8 @@ export const metadata = {
     title: "Newsletter: IT Matters: The Edge",
     description:
         "IT Matters: The Edge, a LinkedIn newsletter of practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher.",
+    alternates: { canonical: "/newsletter" },
+    openGraph: { title: "IT Matters: The Edge | MensaSmoov Technologies and Solutions", description: "A LinkedIn newsletter of practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher.", url: "/newsletter", type: "website", siteName: "MensaSmoov Technologies and Solutions", images: [{ url: "/og-image.png", width: 1200, height: 630 }] },
 };
 
 function formatDate(value: string) {
@@ -43,7 +45,7 @@ export default function NewsletterPage() {
                 >
                     {issue.image ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={issue.image} alt="" loading="lazy" className="w-full aspect-[16/9] object-cover bg-gray-100" />
+                        <img src={issue.image} alt={issue.title} loading="lazy" className="w-full aspect-[16/9] object-cover bg-gray-100" />
                     ) : null}
                     <div className="p-8">
                         <p className="text-sm text-[#05DDFB] font-medium mb-3">{formatDate(issue.date)}</p>
