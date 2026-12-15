@@ -8,7 +8,7 @@ mkdir -p $BK && cp -a $APP/app $APP/components $APP/data $BK/ && cp -a $APP/.env
 restore() { echo "RESTORING"; cp -a $BK/app $BK/components $BK/data $APP/; chown -R mensasmoovts-web: $APP/app $APP/components $APP/data; sudo -u mensasmoovts-web bash -lc "cd $APP && npm run build" >/dev/null 2>&1; systemctl restart mensasmoovts-web; }
 
 # Mail: a copy of the existing msmtp config readable by the site user (nothing is printed)
-[ -f /etc/msmtprc-mts ] || install -m 640 -o root -g mensasmoovts-web /etc/msmtprc /etc/msmtprc-mts
+[ -f /etc/msmtprc-mts ] || install -m 600 -o mensasmoovts-web -g mensasmoovts-web /etc/msmtprc /etc/msmtprc-mts
 # Contact form recipient: the same mailbox the RAW AERO site already sends from (read on the server)
 ADDR=$(sed -n "s/^const FROM_ADDRESS = '\([^']*\)'.*/\1/p" /var/www/rawaero-php/send.php | head -1)
 [ -n "$ADDR" ] || { echo "no mailbox found"; exit 1; }
