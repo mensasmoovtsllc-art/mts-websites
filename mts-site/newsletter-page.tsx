@@ -1,4 +1,5 @@
 import issuesData from "@/data/linkedinIssues.json";
+import { PageHero } from "@/components/PageHero";
 
 const SUBSCRIBE_URL =
     "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7191447795717877761";
@@ -61,21 +62,28 @@ export default function NewsletterPage() {
     return (
         <div className="bg-gray-50 min-h-screen">
             {/* Hero Header */}
-            <div className="bg-[#00345C] text-white py-24">
-                <div className="container mx-auto px-6 text-center">
-                    <div className="inline-block px-3 py-1 mb-4 border border-[#05DDFB]/30 rounded-full text-[#05DDFB] text-xs font-bold tracking-widest uppercase bg-[#05DDFB]/10">
-                        Newsletter
-                    </div>
-                    <h1 className="text-4xl md:text-5xl font-light mb-6 tracking-tight">
-                        Insights &amp; <span className="text-[#05DDFB] font-normal">Innovations</span>
-                    </h1>
-                    <p className="text-xl text-white mb-3 font-normal">IT Matters: The Edge</p>
-                    <p className="text-lg text-white/70 max-w-2xl mx-auto font-light leading-relaxed">
-                        Practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher. Every other Monday: lessons from RMF/ATO and continuous monitoring, what current research says about wireless and AI security, and hands-on how-tos from the lab. Sources cited, no hype.
-                    </p>
-                    <p className="mt-4 text-[#05DDFB] font-medium">New series starts January 4, 2027.</p>
-                </div>
-            </div>
+            <PageHero
+                content={{
+                    eyebrow: "Newsletter · IT Matters: The Edge",
+                    titleLead: "Insights &",
+                    titleAccent: "innovations.",
+                    description:
+                        "Practical cybersecurity from a DoD cybersecurity engineer and doctoral researcher. Every other Monday: lessons from RMF/ATO and continuous monitoring, what current research says about wireless and AI security, and hands-on how-tos from the lab. Sources cited, no hype.",
+                    primaryCta: { label: "Subscribe on LinkedIn", href: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7191447795717877761" },
+                    secondaryCta: { label: "Browse the archive", href: "#archive" },
+                    facts: [
+                        { label: "New series", value: "Starts January 4, 2027", live: true },
+                        { label: "Schedule", value: "Every other Monday" },
+                        { label: "Archive", value: `${all.length} issues` },
+                    ],
+                    cardTitle: "What you'll get",
+                    cardItems: [
+                        { title: "RMF and ATO, in practice", text: "Lessons from authorizing and monitoring DoD systems." },
+                        { title: "Research, explained", text: "What current studies say about wireless and AI security." },
+                        { title: "From the lab", text: "Hands-on how-tos you can try yourself." },
+                    ],
+                }}
+            />
             <div className="container mx-auto px-6 py-16">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                     {/* Newsletter issues */}
@@ -101,7 +109,7 @@ export default function NewsletterPage() {
                             )}
                         </section>
                         {archive.length > 0 ? (
-                            <section>
+                            <section id="archive" className="scroll-mt-20">
                                 <h2 className="text-3xl text-[#00345C] font-light mb-2">Archive (2024–2026)</h2>
                                 <p className="text-[#00345C]/70 font-light mb-6">
                                     Earlier articles on cybersecurity, AI and innovation strategy.
