@@ -169,7 +169,7 @@ footer{background:#061829;color:#9fc3dc;padding:18px max(5vw,16px);font-size:14p
 
 <script>
 {
-const certs=[["CISSP",1],["CISM",1],["CompTIA SecurityX (formerly CASP+)",0],["CEH",0],["CHFI",0],["CompTIA CySA+",0],["CompTIA PenTest+",0],["CompTIA Security+",0],["CompTIA Network+",0],["CompTIA A+",0],["CCNA",0],["ITIL Foundation",0]];
+const certs=[["CISSP",1],["CISM",1],["CompTIA SecurityX (formerly CASP+)",0],["CEH",0],["CHFI",0],["CompTIA CySA+",0],["CompTIA PenTest+",0],["CompTIA Security+",0],["CompTIA Network+",0],["CompTIA A+",0]];
 document.getElementById('chips').innerHTML=certs.map(([n,k])=>`<span class="${k?'key':''}">${n}</span>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
