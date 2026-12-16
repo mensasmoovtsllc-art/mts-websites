@@ -49,7 +49,7 @@ export function PageHero({ content, backgroundVideo }: { content: PageHeroConten
           <h1 className="mb-8 leading-[1.05] text-5xl md:text-6xl xl:text-[4.25rem] font-semibold tracking-tight">
             {titleLead && <span className="block text-white">{titleLead}</span>}
             {titleAccent && (
-              <span className="block bg-linear-to-r from-[#05DDFB] via-[#7CEBFF] to-[#F1C40F] bg-clip-text text-transparent">
+              <span className="block pb-[0.12em] bg-linear-to-r from-[#05DDFB] via-[#7CEBFF] to-[#F1C40F] bg-clip-text text-transparent">
                 {titleAccent}
               </span>
             )}
