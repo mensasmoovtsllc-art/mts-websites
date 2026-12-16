@@ -34,4 +34,11 @@ d["hero"].update({
     ],
 })
 dp.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+# Serve /assets/* from this site (the old API address no longer serves them)
+cp = app / "lib/content.ts"; c = cp.read_text(encoding="utf-8")
+if 'startsWith("/assets/")' not in c:
+    old = '  if (/^https?:\\/\\//i.test(path)) return path;\n'
+    assert old in c, "withAssetBase pattern not found"
+    c = c.replace(old, old + '  if (path.startsWith("/assets/")) return path;\n', 1)
+    cp.write_text(c, encoding="utf-8")
 print("about hero updated")
